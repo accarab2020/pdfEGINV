@@ -1,0 +1,33 @@
+﻿.downloadAllBtn, #cancelDownloadBtn {
+    font-size: 14px;
+    cursor: pointer !important;
+    border: 0;
+}
+    .downloadAllBtn .downloadAllBtnText, #cancelDownloadBtn .downloadAllBtnText {
+        display: table-caption;
+        color: #427199;
+    }
+
+    .downloadAllBtn.disabled .downloadAllBtnText {
+        color: red;
+    }
+
+.downloadAllBtn.disabled {
+    cursor: not-allowed !important;
+}
+#downloadModal{
+    z-index: 99999999;
+}
+#optionCheckboxes {
+    padding-right: 20px;
+}
+#optionCheckboxes .form-check-input {
+    margin-right: -1.25rem !important;
+    right: 0 !important;
+}
+#optionCheckboxes .label {
+        margin-right: 10px;
+}
+#optionCheckboxes .form-check {
+    padding-right: 0;
+}
